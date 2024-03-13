@@ -10,4 +10,4 @@
 <br>`One of the best lib for Tables`
 
 [🔗](https://www.ag-grid.com/) Apex Charts 
-<br>`lib for data charts`
+<br>`Lib for data charts`
