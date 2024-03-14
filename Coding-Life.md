@@ -1,6 +1,6 @@
 # Frontend Lib
 
-[](https://react-dropzone.js.org/) React-Dropzone
+[🔗](https://react-dropzone.js.org/) React-Dropzone
 <br>`Lib for drag&drop upload`
 
 [🔗](https://swiperjs.com/) Swiper
