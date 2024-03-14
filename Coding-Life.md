@@ -11,3 +11,6 @@
 
 [🔗](https://www.ag-grid.com/) Apex Charts 
 <br>`Lib for data charts`
+
+[🔗](https://pqina.nl/pintura/) Pintura
+<br>`One of the best lib for image editing`
